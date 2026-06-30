@@ -14,5 +14,17 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Floor 2.unity
     guid: 9b76590e2dc83ee49a15fdea5fbfeed5
+  - enabled: 1
+    path: Assets/Scenes/Room A1.unity
+    guid: ca9203032804deb40b0f9ac0637d5228
+  - enabled: 1
+    path: Assets/Scenes/Room A2.unity
+    guid: 7cdbb8fb903e7cd4db91cdba10327310
+  - enabled: 1
+    path: Assets/Scenes/Room A3.unity
+    guid: 8d756ef822da92146bce2a21885d0f3e
+  - enabled: 1
+    path: Assets/Scenes/End.unity
+    guid: 7cfd1f9568e27994b9f067eecfd58d81
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

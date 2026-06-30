@@ -1115,7 +1115,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 2.0531292}
+  m_Offset: {x: -0.032506466, y: 2.0531292}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1125,7 +1125,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 7.9789486}
+  m_Size: {x: 0.93498707, y: 7.9789486}
   m_EdgeRadius: 0
 --- !u!4 &227177923
 Transform:
@@ -1136,11 +1136,11 @@ Transform:
   m_GameObject: {fileID: 227177921}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.5036429, y: 1.0709785, z: 0}
-  m_LocalScale: {x: 0.0123733645, y: 0.9115408, z: 0.9976122}
+  m_LocalPosition: {x: -16.011997, y: -3.91459, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1638927758}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &246814464
 GameObject:
@@ -1429,7 +1429,6 @@ GameObject:
   - component: {fileID: 298819603}
   - component: {fileID: 298819602}
   - component: {fileID: 298819604}
-  - component: {fileID: 298819605}
   m_Layer: 0
   m_Name: Lift
   m_TagString: Untagged
@@ -1558,18 +1557,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &298819605
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 298819601}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f0007458c714a4e47a1a3c0b468cd6c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorInteract
 --- !u!1 &319407348
 GameObject:
   m_ObjectHideFlags: 0
@@ -2010,11 +1997,11 @@ Transform:
   m_GameObject: {fileID: 405457204}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.5040686, y: 1.0709785, z: 0}
-  m_LocalScale: {x: 0.0123733645, y: 0.9115408, z: 0.9976122}
+  m_LocalPosition: {x: 65.43, y: -3.91459, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1638927758}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &435054463
 GameObject:
@@ -2211,7 +2198,6 @@ GameObject:
   - component: {fileID: 466647118}
   - component: {fileID: 466647117}
   - component: {fileID: 466647116}
-  - component: {fileID: 466647115}
   m_Layer: 0
   m_Name: Lift (4)
   m_TagString: Untagged
@@ -2219,18 +2205,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &466647115
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 466647114}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f0007458c714a4e47a1a3c0b468cd6c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorInteract
 --- !u!61 &466647116
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2576,7 +2550,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.560005, y: -1.5830746, z: -10}
+  m_LocalPosition: {x: -7.9995346, y: -1.5830746, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3954,7 +3928,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.27007124, g: 0.8301887, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3973,7 +3947,7 @@ Transform:
   m_GameObject: {fileID: 697039537}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.21927829, y: 2.9985135, z: 0}
+  m_LocalPosition: {x: -0.21927829, y: 2.1, z: 0}
   m_LocalScale: {x: 0.01611663, y: 0.34060633, z: 0.18638389}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7807,6 +7781,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1597754647}
   - component: {fileID: 1597754646}
+  - component: {fileID: 1597754649}
+  - component: {fileID: 1597754648}
   m_Layer: 0
   m_Name: Tank (1)
   m_TagString: Untagged
@@ -7889,6 +7865,65 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1638927758}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1597754648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597754645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f62ff624145481647bff8b252e129f7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExitDoor
+  nextSceneName: End
+--- !u!61 &1597754649
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597754645}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 3, y: 1}
+  m_EdgeRadius: 0
 --- !u!1 &1638927757
 GameObject:
   m_ObjectHideFlags: 0
@@ -7979,8 +8014,6 @@ Transform:
   - {fileID: 1499036563}
   - {fileID: 1804478773}
   - {fileID: 839907475}
-  - {fileID: 227177923}
-  - {fileID: 405457206}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1659565847
@@ -9255,7 +9288,6 @@ GameObject:
   - component: {fileID: 2144513546}
   - component: {fileID: 2144513545}
   - component: {fileID: 2144513544}
-  - component: {fileID: 2144513543}
   m_Layer: 0
   m_Name: Lift (3)
   m_TagString: Untagged
@@ -9263,18 +9295,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2144513543
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2144513542}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f0007458c714a4e47a1a3c0b468cd6c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DoorInteract
 --- !u!61 &2144513544
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9468,3 +9488,5 @@ SceneRoots:
   - {fileID: 1152172772}
   - {fileID: 1882087857}
   - {fileID: 636212201}
+  - {fileID: 227177923}
+  - {fileID: 405457206}
